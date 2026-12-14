@@ -26,3 +26,8 @@ python -m pytest -q
 
 ## Screenshots / Plots
 - *Placeholder:* `docs/plots/aeromesh_quad_preview.png`
+
+## Simulation Results
+
+![AeroMesh 2D Pro Element Quality & Aspect Ratio](docs/plots/aeromesh_quality_stats.png)
+

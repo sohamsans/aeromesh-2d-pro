@@ -17,3 +17,8 @@
   - Badges: `Gmsh Quad Mesh` · `FastAPI + React` · `y+ Calculator`
 - **NDA / Accuracy Flags:**
   - Local project without a remote GitHub repo yet; recommended to initialize git and push to `sohamsans/aeromesh-2d-pro`.
+
+## Simulation Results
+
+![AeroMesh 2D Pro Element Quality & Aspect Ratio](docs/plots/aeromesh_quality_stats.png)
+
